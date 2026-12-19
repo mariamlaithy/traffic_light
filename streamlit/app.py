@@ -80,7 +80,7 @@ st.divider()
 
 DETECTION_PATH = "models\\yolo26n.onnx"
 
-CLASSIFICATION_PATH = "models\\yolo26n-cls.onnx"
+CLASSIFICATION_PATH = "models\\best.onnx"
 
 
 # =====================================================
