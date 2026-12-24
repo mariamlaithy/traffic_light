@@ -78,9 +78,9 @@ st.divider()
 # 4. MODEL PATHS
 # =====================================================
 
-DETECTION_PATH = "models\\yolo26n.onnx"
+DETECTION_PATH = "streamlit\\models\\yolo26n.onnx"
 
-CLASSIFICATION_PATH = "models\\best.onnx"
+CLASSIFICATION_PATH = "streamlit\\models\\best.onnx"
 
 
 # =====================================================
